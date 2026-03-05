@@ -1,0 +1,73 @@
+
+
+
+
+
+
+
+
+
+
+:root {
+        --emerald-dark: #064e3b;
+        --emerald-light: #10b981;
+        --gold: #fbbf24;
+    }
+
+    body {
+        font-family: 'Noto Sans Bengali', 'Inter', sans-serif;
+        background: linear-gradient(135deg, #020617 0%, #064e3b 100%);
+        color: #f8fafc;
+        min-height: 100vh;
+        margin: 0;
+        overflow-x: hidden;
+    }
+
+    .arabic-text {
+        font-family: 'Amiri', serif;
+        direction: rtl;
+    }
+
+    .glass-card {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 1.5rem;
+    }
+
+    .gold-gradient-text {
+        background: linear-gradient(to right, #fbbf24, #f59e0b, #d97706);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .islamic-pattern {
+        background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l5.878 18.09h19.022l-15.39 11.18 5.878 18.09-15.39-11.18-15.39 11.18 5.878-18.09-15.39-11.18h19.022L30 0z' fill='%23fbbf24' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+    }
+
+    .mosque-silhouette {
+        mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+        opacity: 0.2;
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    @keyframes glow {
+        0%, 100% { box-shadow: 0 0 5px rgba(251, 191, 36, 0.2); }
+        50% { box-shadow: 0 0 20px rgba(251, 191, 36, 0.5); }
+    }
+
+    .ai-glow { animation: glow 3s infinite; }
+
+    .loading-spinner {
+        border: 3px solid rgba(255, 255, 255, 0.1);
+        border-top: 3px solid var(--gold);
+        border-radius: 50%;
+        width: 20px;
+        height: 20px;
+        animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+</style>
